@@ -2,10 +2,10 @@
 
 Electronics & Computer Science (ECS) student at **Fr. Conceicao Rodrigues College of Engineering (FRCRCE), Mumbai University (2024–2028)**. I build practical AI web apps, Python data stories, and security/IoT prototypes.
 
-- 🔭 Currently building: **[BriefReady](https://briefready-ten-tau.vercel.app)** — turns vague project requests into structured client briefs
-- 🌱 Exploring: Generative AI workflows, full-stack TypeScript/Python, and Cybersecurity fundamentals (Cisco NetAcad)
-- 💼 Open to: **Remote internships** in AI/GenAI, Full-Stack Development, Data Analytics, or Cybersecurity
-- 📫 Reach me: [aaryalad49@gmail.com](mailto:aaryalad49@gmail.com) | [Portfolio](https://aarya749l.github.io)
+- Currently building: **[BriefReady](https://briefready-ten-tau.vercel.app)** — turns vague project requests into structured client briefs
+- Exploring: Generative AI workflows, full-stack TypeScript/Python, and Cybersecurity fundamentals (Cisco NetAcad)
+- Open to: **Remote internships** in AI/GenAI, Full-Stack Development, Data Analytics, or Cybersecurity
+- Reach me: [aaryalad49@gmail.com](mailto:aaryalad49@gmail.com) | [Portfolio](https://aarya749l.github.io)
 
 ### Featured Projects
 - **[BriefReady](https://github.com/aarya749l/briefready)** (`TypeScript` · [Live Demo](https://briefready-ten-tau.vercel.app)) — Converts messy project requests into confirmed, unclear, and missing requirements with prioritized client questions.
